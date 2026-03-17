@@ -3,7 +3,7 @@
 ## Môn học
 Lập trình Backend
 
-## Nhóm 6
+## Nhóm 6_13
 
 ### Thành viên
 - Lê Văn Hoàng Lân – 1771020414
